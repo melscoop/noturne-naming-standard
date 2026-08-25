@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="The Nocturne Naming Standard. NNS 0.1 — First Blood. children-of-the-night, impaler-case.">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#6d1119" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#0a0708" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0a0708"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#38282b" stroke-width="1"/>
+
+  <text x="600" y="130" text-anchor="middle" fill="#b4212e"
+        font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="9">
+    NOCTURNE NAMING STANDARD
+  </text>
+
+  <text x="600" y="228" text-anchor="middle" fill="#ece6e0"
+        font-family="Palatino, Georgia, serif" font-size="78">
+    The Nocturne Naming Standard
+  </text>
+
+  <text x="600" y="278" text-anchor="middle" fill="#a9a09c"
+        font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="6">
+    NNS 0.1 — FIRST BLOOD
+  </text>
+
+  <line x1="480" y1="318" x2="720" y2="318" stroke="#6d1119" stroke-width="2"/>
+
+  <text x="600" y="400" text-anchor="middle" fill="#ece6e0"
+        font-family="ui-monospace, Menlo, monospace" font-size="52">
+    children-of-the-night
+  </text>
+
+  <text x="600" y="452" text-anchor="middle" fill="#d84250"
+        font-family="ui-monospace, Menlo, monospace" font-size="30">
+    impaler-case
+  </text>
+
+  <text x="600" y="500" text-anchor="middle" fill="#766e6b"
+        font-family="ui-monospace, Menlo, monospace" font-size="20">
+    conventional term: kebab-case
+  </text>
+
+  <text x="600" y="556" text-anchor="middle" fill="#a9a09c"
+        font-family="Palatino, Georgia, serif" font-size="26" font-style="italic">
+    A vampire-inspired vocabulary for technical naming conventions.
+  </text>
+</svg>

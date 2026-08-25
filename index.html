@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Nocturne Naming Standard — NNS 0.1, First Blood</title>
+<meta name="description" content="The Nocturne Naming Standard is a vampire-inspired alternative vocabulary for programming and technical naming conventions.">
+<meta name="author" content="melscoop">
+<meta name="theme-color" content="#0a0708">
+<meta name="color-scheme" content="dark">
+
+<link rel="canonical" href="https://melscoop.github.io/noturne-naming-standard/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Nocturne Naming Standard">
+<meta property="og:title" content="The Nocturne Naming Standard — NNS 0.1, First Blood">
+<meta property="og:description" content="The Nocturne Naming Standard is a vampire-inspired alternative vocabulary for programming and technical naming conventions.">
+<meta property="og:url" content="https://melscoop.github.io/noturne-naming-standard/">
+<meta property="og:image" content="https://melscoop.github.io/noturne-naming-standard/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Nocturne Naming Standard, NNS 0.1 — First Blood. children-of-the-night, impaler-case.">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Nocturne Naming Standard — NNS 0.1, First Blood">
+<meta name="twitter:description" content="A vampire-inspired vocabulary for technical naming conventions.">
+<meta name="twitter:image" content="https://melscoop.github.io/noturne-naming-standard/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "name": "The Nocturne Naming Standard",
+  "alternateName": "NNS",
+  "version": "0.1",
+  "headline": "The Nocturne Naming Standard — NNS 0.1, First Blood",
+  "description": "The Nocturne Naming Standard is a vampire-inspired alternative vocabulary for programming and technical naming conventions.",
+  "url": "https://melscoop.github.io/noturne-naming-standard/",
+  "license": "https://opensource.org/licenses/MIT",
+  "inLanguage": "en"
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="./">
+      <span class="wordmark-mark" aria-hidden="true">&#10013;</span>
+      <span class="wordmark-text">NNS</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#terminology">Terminology</a></li>
+        <li><a href="#comparison">Comparison</a></li>
+        <li><a href="#contexts">Contexts</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
+        <li><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/specification.md">Specification</a></li>
+        <li><a href="https://github.com/melscoop/noturne-naming-standard">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Nocturne Naming Standard</p>
+      <h1 id="hero-title">The Nocturne&nbsp;Naming&nbsp;Standard</h1>
+      <p class="release">NNS 0.1 — First Blood</p>
+      <blockquote class="tagline">
+        A vampire-inspired vocabulary for technical naming conventions.
+      </blockquote>
+
+      <div class="specimen">
+        <p class="specimen-example"><code>children-of-the-night</code></p>
+        <p class="specimen-term"><strong>impaler-case</strong></p>
+        <p class="specimen-conventional">Conventional term: <code>kebab-case</code></p>
+        <p class="specimen-note">
+          The term references <b>Vlad III of Wallachia</b>, commonly known as Vlad the Impaler.
+          Bram Stoker later used the name Dracula for his fictional vampire Count Dracula, although
+          the exact relationship between the historical Vlad and Stoker&rsquo;s literary character
+          remains debated.
+        </p>
+      </div>
+
+      <p class="hero-actions">
+        <a class="button button-primary" href="#comparison">See the conventions</a>
+        <a class="button" href="https://github.com/melscoop/noturne-naming-standard/blob/main/specification.md">Read the specification</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ PREMISE ============ -->
+  <section class="section" aria-labelledby="premise-title">
+    <div class="wrap narrow">
+      <h2 id="premise-title">The premise</h2>
+      <p>
+        Naming conventions have accumulated terms such as camelCase, snake_case, PascalCase, and
+        kebab-case. The Nocturne Naming Standard asks a simple question:
+      </p>
+      <p class="lead-question">What if naming things were considerably more gothic?</p>
+      <p>
+        NNS is <strong>alternative terminology</strong>. It renames the conventions we already use,
+        drawing each name from vampire folklore, gothic imagery, vampire literature, and the
+        historical figures associated with vampire mythology.
+      </p>
+      <p>
+        NNS does <strong>not</strong> alter programming-language grammar or syntax. It introduces no
+        new characters, no parser, and no rules for any language.
+        <code>childrenOfTheNight</code> is a camelCase identifier before and after you call it
+        <code>batWingCase</code>. Only the vocabulary changes.
+      </p>
+      <p>
+        Every term is built to survive independently of the joke: a precise definition, an explicit
+        conventional equivalent, and a rationale connecting the metaphor to the actual shape of the
+        syntax.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ TERMINOLOGY TABLE ============ -->
+  <section class="section section-alt" id="terminology" aria-labelledby="terminology-title">
+    <div class="wrap">
+      <h2 id="terminology-title">Official terminology</h2>
+      <p class="section-intro">The complete term list for NNS 0.1 — First Blood.</p>
+
+      <div class="table-scroll">
+        <table class="mapping">
+          <caption class="visually-hidden">
+            Mapping of Nocturne Naming Standard terms to conventional naming-convention names, with examples
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">NNS term</th>
+              <th scope="col">Conventional term</th>
+              <th scope="col">Example</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/impaler-case.md"><code>impaler-case</code></a></th>
+              <td>kebab-case</td>
+              <td><code>children-of-the-night</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/snake-case.md"><code>snake_case</code></a></th>
+              <td>snake_case</td>
+              <td><code>children_of_the_night</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/bat-wing-case.md"><code>batWingCase</code></a></th>
+              <td>camelCase</td>
+              <td><code>childrenOfTheNight</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/count-case.md"><code>CountCase</code></a></th>
+              <td>PascalCase</td>
+              <td><code>ChildrenOfTheNight</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/coffin-case.md"><code>COFFIN_CASE</code></a></th>
+              <td>SCREAMING_SNAKE_CASE</td>
+              <td><code>CHILDREN_OF_THE_NIGHT</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/blood-case.md"><code>blood.case</code></a></th>
+              <td>dot.case</td>
+              <td><code>children.of.the.night</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/bite-case.md"><code>bite:case</code></a></th>
+              <td>colon-separated</td>
+              <td><code>children:of:the:night</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/stake-case.md"><code>stake/case</code></a></th>
+              <td>slash-separated</td>
+              <td><code>children/of/the/night</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/ancient-case.md"><code>ancientcase</code></a></th>
+              <td>flatcase / lowercase</td>
+              <td><code>childrenofthenight</code></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/elder-case.md"><code>ELDERCASE</code></a></th>
+              <td>uppercase flatcase</td>
+              <td><code>CHILDRENOFTHENIGHT</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMPARISON ============ -->
+  <section class="section" id="comparison" aria-labelledby="comparison-title">
+    <div class="wrap">
+      <h2 id="comparison-title">The conventions</h2>
+      <p class="section-intro">
+        One phrase, ten forms. Type your own below to see it in every convention.
+      </p>
+
+      <div class="converter">
+        <label class="converter-label" for="phrase-input">Phrase</label>
+        <input
+          id="phrase-input"
+          class="converter-input"
+          type="text"
+          value="children of the night"
+          autocomplete="off"
+          spellcheck="false"
+          aria-describedby="phrase-help">
+        <p id="phrase-help" class="converter-help">
+          Letters, numbers, and spaces. Every card updates as you type.
+        </p>
+      </div>
+
+      <ul class="grid" id="comparison-grid">
+        <li class="card" data-case="impaler">
+          <p class="card-example"><code data-example>children-of-the-night</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/impaler-case.md">impaler-case</a></p>
+          <p class="card-conventional">kebab-case</p>
+          <p class="card-why">Hyphens impale the words together. Vlad III of Wallachia.</p>
+        </li>
+        <li class="card" data-case="snake">
+          <p class="card-example"><code data-example>children_of_the_night</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/snake-case.md">snake_case</a></p>
+          <p class="card-conventional">snake_case</p>
+          <p class="card-why">Kept unrenamed. Some conventions were already nocturnal enough.</p>
+        </li>
+        <li class="card" data-case="batwing">
+          <p class="card-example"><code data-example>childrenOfTheNight</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/bat-wing-case.md">batWingCase</a></p>
+          <p class="card-conventional">camelCase</p>
+          <p class="card-why">Internal capitals rise from the identifier like raised bat wings.</p>
+        </li>
+        <li class="card" data-case="count">
+          <p class="card-example"><code data-example>ChildrenOfTheNight</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/count-case.md">CountCase</a></p>
+          <p class="card-conventional">PascalCase</p>
+          <p class="card-why">Every word elevated, like an aristocratic title. Count Dracula.</p>
+        </li>
+        <li class="card" data-case="coffin">
+          <p class="card-example"><code data-example>CHILDREN_OF_THE_NIGHT</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/coffin-case.md">COFFIN_CASE</a></p>
+          <p class="card-conventional">SCREAMING_SNAKE_CASE</p>
+          <p class="card-why">A rectangular block, sealed along the baseline. Heavy and immovable.</p>
+        </li>
+        <li class="card" data-case="blood">
+          <p class="card-example"><code data-example>children.of.the.night</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/blood-case.md">blood.case</a></p>
+          <p class="card-conventional">dot.case</p>
+          <p class="card-why">Each period is a small round mark on the line. A drop of blood.</p>
+        </li>
+        <li class="card" data-case="bite">
+          <p class="card-example"><code data-example>children:of:the:night</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/bite-case.md">bite:case</a></p>
+          <p class="card-conventional">colon-separated</p>
+          <p class="card-why">Two marks, vertically paired: the shape left by a pair of fangs.</p>
+        </li>
+        <li class="card" data-case="stake">
+          <p class="card-example"><code data-example>children/of/the/night</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/stake-case.md">stake/case</a></p>
+          <p class="card-conventional">slash-separated</p>
+          <p class="card-why">A single angled stroke driven between components. A stake.</p>
+        </li>
+        <li class="card" data-case="ancient">
+          <p class="card-example"><code data-example>childrenofthenight</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/ancient-case.md">ancientcase</a></p>
+          <p class="card-conventional">flatcase / lowercase</p>
+          <p class="card-why">Nothing separated, nothing elevated. A primordial form.</p>
+        </li>
+        <li class="card" data-case="elder">
+          <p class="card-example"><code data-example>CHILDRENOFTHENIGHT</code></p>
+          <p class="card-term"><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/standards/elder-case.md">ELDERCASE</a></p>
+          <p class="card-conventional">uppercase flatcase</p>
+          <p class="card-why">Full height, unbroken. The Elder: ancient and visually dominant.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PHILOSOPHY ============ -->
+  <section class="section section-alt" id="philosophy" aria-labelledby="philosophy-title">
+    <div class="wrap narrow">
+      <h2 id="philosophy-title">Naming philosophy</h2>
+      <p>
+        Do not randomly attach horror words to syntax. NNS uses a coherent vampire vocabulary in
+        which each metaphor has a real relationship to the pattern it names.
+      </p>
+
+      <div class="table-scroll">
+        <table class="reasoning">
+          <caption class="visually-hidden">Reasoning connecting each syntax to its metaphor and NNS term</caption>
+          <thead>
+            <tr>
+              <th scope="col">Syntax</th>
+              <th scope="col">Metaphor</th>
+              <th scope="col">Term</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>-</code></td><td>impaling</td><td><code>impaler-case</code></td></tr>
+            <tr><td><code>_</code></td><td>already serpentine</td><td><code>snake_case</code></td></tr>
+            <tr><td>internal capitals</td><td>raised bat wings</td><td><code>batWingCase</code></td></tr>
+            <tr><td>leading capitals</td><td>aristocratic title</td><td><code>CountCase</code></td></tr>
+            <tr><td>uppercase + <code>_</code></td><td>a sealed coffin</td><td><code>COFFIN_CASE</code></td></tr>
+            <tr><td><code>.</code></td><td>drops of blood</td><td><code>blood.case</code></td></tr>
+            <tr><td><code>:</code></td><td>paired bite marks</td><td><code>bite:case</code></td></tr>
+            <tr><td><code>/</code></td><td>a driven stake</td><td><code>stake/case</code></td></tr>
+            <tr><td>flat lowercase</td><td>primordial form</td><td><code>ancientcase</code></td></tr>
+            <tr><td>flat uppercase</td><td>the Elder form</td><td><code>ELDERCASE</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="principle">Being spooky is not sufficient.</p>
+      <p>
+        A proposed term must have a meaningful relationship to the syntax it describes. Remove the
+        vampire theme: if the metaphor no longer explains the shape of the syntax, it was decoration
+        rather than terminology. Future terms follow the same principle — see
+        <a href="https://github.com/melscoop/noturne-naming-standard/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CONTEXTS ============ -->
+  <section class="section" id="contexts" aria-labelledby="contexts-title">
+    <div class="wrap">
+      <h2 id="contexts-title">Context matters</h2>
+      <p class="section-intro">
+        Not every naming form works as an identifier in every language.
+        <code>children-of-the-night</code> is <b>not</b> a valid JavaScript variable name —
+        JavaScript reads the hyphen as subtraction. That does not make
+        <code>impaler-case</code> invalid; it makes JavaScript variables the wrong place to
+        demonstrate it.
+      </p>
+
+      <div class="context-grid">
+        <article class="context">
+          <h3><code>impaler-case</code> belongs here</h3>
+          <pre><code>children-of-the-night.html
+
+/images/castle-on-the-hill.jpg
+
+https://example.com/children-of-the-night</code></pre>
+          <pre><code class="lang">CSS</code>
+<code>.children-of-the-night {
+    display: block;
+}</code></pre>
+          <pre><code class="lang">HTML</code>
+<code>&lt;div class="children-of-the-night"&gt;</code></pre>
+          <pre><code class="lang">JSON</code>
+<code>{
+  "children-of-the-night": true
+}</code></pre>
+        </article>
+
+        <article class="context">
+          <h3><code>stake/case</code> belongs here</h3>
+          <pre><code>stories/transylvania/castle-dracula
+
+api/v1/children-of-the-night
+
+archives/vlad/1462</code></pre>
+          <p class="context-note">
+            Note how often the individual components are themselves <code>impaler-case</code>. The
+            two conventions compose: <code>stake/case</code> governs the relationship between
+            components, not their spelling.
+          </p>
+        </article>
+
+        <article class="context">
+          <h3><code>batWingCase</code> and <code>CountCase</code> belong here</h3>
+          <pre><code class="lang">JavaScript</code>
+<code>const childrenOfTheNight = ["vlad", "lucy", "mina"];
+
+function riseFromTheGrave(hourOfNight) {
+    return hourOfNight &gt;= 22;
+}</code></pre>
+          <pre><code class="lang">TypeScript</code>
+<code>class CastleDracula {
+    private readonly nightWatch: NightWatchService;
+}</code></pre>
+        </article>
+
+        <article class="context">
+          <h3><code>snake_case</code> and <code>COFFIN_CASE</code> belong here</h3>
+          <pre><code class="lang">Python</code>
+<code>children_of_the_night = ["vlad", "lucy", "mina"]
+
+def rise_from_the_grave(hour_of_night):
+    return hour_of_night &gt;= 22</code></pre>
+          <pre><code class="lang">Shell</code>
+<code>export CHILDREN_OF_THE_NIGHT=true
+export SUNRISE_TIMEOUT_MS=30000</code></pre>
+        </article>
+      </div>
+
+      <p class="more-link">
+        Many more, for every convention, in <a href="https://github.com/melscoop/noturne-naming-standard/blob/main/examples.md">examples.md</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ VERSION ============ -->
+  <section class="section section-alt" id="version" aria-labelledby="version-title">
+    <div class="wrap narrow">
+      <h2 id="version-title">Versioning</h2>
+      <p>NNS releases carry thematic names. The current release is:</p>
+      <p class="current-release"><strong>NNS 0.1 — First Blood</strong></p>
+      <p>The following release names are reserved:</p>
+      <ul class="release-list">
+        <li><span class="release-num">NNS 0.2</span> The Turning</li>
+        <li><span class="release-num">NNS 0.5</span> Nightfall</li>
+        <li><span class="release-num">NNS 1.0</span> The Awakening</li>
+      </ul>
+      <p>
+        Read the normative rules in <a href="https://github.com/melscoop/noturne-naming-standard/blob/main/specification.md">specification.md</a>, the defined
+        terms in <a href="https://github.com/melscoop/noturne-naming-standard/blob/main/glossary.md">glossary.md</a>, and the per-convention documents in
+        <a href="https://github.com/melscoop/noturne-naming-standard/tree/main/standards">standards/</a>.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-title">The Nocturne Naming Standard</p>
+      <p class="footer-sub">NNS 0.1 — First Blood</p>
+    </div>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/specification.md">Specification</a></li>
+        <li><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/glossary.md">Glossary</a></li>
+        <li><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/examples.md">Examples</a></li>
+        <li><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/CONTRIBUTING.md">Contributing</a></li>
+        <li><a href="https://github.com/melscoop/noturne-naming-standard/blob/main/LICENSE">MIT License</a></li>
+        <li><a href="https://github.com/melscoop/noturne-naming-standard">Repository</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap">
+    <p class="footer-note">
+      The terminology and specification are intended to be freely referenced, discussed, and
+      implemented. Source code is available under the MIT License.
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
